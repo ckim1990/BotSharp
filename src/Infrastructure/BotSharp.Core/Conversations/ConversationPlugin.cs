@@ -67,6 +67,7 @@ public class ConversationPlugin : IBotSharpPlugin
         services.AddScoped<IExecutor, InstructExecutor>();
         services.AddScoped<IInstructService, InstructService>();
         services.AddScoped<ITokenStatistics, TokenStatistics>();
+        services.AddScoped<IMemoryCompressionService, MemoryCompressionService>();
 
         services.AddScoped<IAgentUtilityHook, WebSearchUtilityHook>();
     }

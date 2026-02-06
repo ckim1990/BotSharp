@@ -13,6 +13,7 @@ public class ConversationSetting
     public bool EnableStateLog { get; set; }
     public bool EnableTranslationMemory { get; set; }
     public CleanConversationSetting CleanSetting { get; set; } = new();
+    public MemoryCompressionSetting MemoryCompression { get; set; } = new();
     public RateLimitSetting RateLimit { get; set; } = new();
     public FileSelectSetting? FileSelect { get; set; }
 }
