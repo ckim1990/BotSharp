@@ -57,6 +57,7 @@ public class ConversationPlugin : IBotSharpPlugin
         services.AddScoped<IConversationStorage, ConversationStorage>();
         services.AddScoped<IConversationService, ConversationService>();
         services.AddScoped<IConversationStateService, ConversationStateService>();
+        services.AddScoped<IConversationMemoryAnalysisService, ConversationMemoryAnalysisService>();
         services.AddScoped<ITranslationService, TranslationService>();
 
         // Rich content messaging
